@@ -1,0 +1,24 @@
+# Файлы сборки
+*.exe
+*.out
+*.o
+*.obj
+*.dSYM/
+
+# Файлы отладки
+*.log
+*.pid
+*.seed
+
+# Редакторы
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
